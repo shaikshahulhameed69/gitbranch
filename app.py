@@ -24,3 +24,4 @@ while True:
     else:
         print("Invalid option.")
         x=15
+        y-16
