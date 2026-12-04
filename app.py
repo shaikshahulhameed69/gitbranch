@@ -23,6 +23,6 @@ while True:
         break
     else:
         print("Invalid option.")
-        x=15
+        x=24
         y=16
         z=17
