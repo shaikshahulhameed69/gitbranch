@@ -23,5 +23,5 @@ while True:
         break
     else:
         print("Invalid option.")
-        x=15
+        x=33
         y-16
